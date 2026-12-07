@@ -126,8 +126,6 @@
     border: 6px solid #fff;
     background: #F1F4F7;
     box-shadow: 0 14px 28px -12px rgba(0, 0, 0, .55);
-    cursor: pointer;
-    font: inherit; color: var(--muted);
     transform: rotate(-1.2deg);
   }
   .photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -377,27 +375,20 @@
 </head>
 <body>
 
-<div class="toolbar" role="toolbar" aria-label="Công cụ chỉnh hồ sơ">
-  <span class="hint">Ô vàng là thông tin cần bổ sung. Bấm “Sửa nội dung” để điền.</span>
-  <button class="btn" id="btnPhoto" type="button">Đổi ảnh</button>
-  <button class="btn" id="btnEdit" type="button" aria-pressed="false">Sửa nội dung</button>
+<div class="toolbar" role="toolbar" aria-label="Công cụ">
   <button class="btn" id="btnPrint" type="button">In / Lưu PDF</button>
-  <button class="btn quiet" id="btnReset" type="button">Khôi phục bản gốc</button>
 </div>
 
 <main class="folder">
-  <div class="folder-tab" aria-hidden="true">Hồ sơ ứng viên – Nhân sự, Hành chính</div>
+  <!-- <div class="folder-tab" aria-hidden="true">Hồ sơ ứng viên – Nhân sự, Hành chính</div> -->
   <div class="folder-body">
     <article class="sheet">
 
       <header class="head">
-        <button class="photo" id="photo" type="button" aria-label="Ảnh hồ sơ 3×4. Bấm để đổi ảnh, hoặc kéo thả ảnh vào đây.">
-          <img id="photoImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="Ảnh chân dung Nguyễn Ngọc Quỳnh Anh">
-          <span class="empty"><b>Ảnh 3×4</b>Bấm hoặc kéo thả ảnh vào đây</span>
-          <span class="swap">Đổi ảnh</span>
+        <div class="photo has-img">
+          <img src="hinh1.jpg" alt="Ảnh chân dung Nguyễn Ngọc Quỳnh Anh">
           <i></i><i></i><i></i><i></i>
-        </button>
-        <input type="file" id="photoInput" accept="image/*" hidden>
+        </div>
 
         <div>
           <p class="doc-kind">Sơ yếu lý lịch ứng viên</p>
@@ -420,8 +411,7 @@
           <section aria-labelledby="s1">
             <h2 id="s1"><span class="num">I.</span>Mục tiêu nghề nghiệp</h2>
             <p class="lead" data-k="objective">
-              Hơn 12 năm làm công tác tổ chức – hành chính – nhân sự trong ngành y tế công lập, trong đó nhiều năm giữ vai trò Phó Trưởng phòng Tổ chức – Hành chính. Có bằng Cử nhân Quản trị Kinh doanh. Tôi muốn đưa kinh nghiệm quản lý hồ sơ, quy chế và đánh giá nhân sự vào môi trường doanh nghiệp tại YLC: xây dựng công tác nhân sự rõ ràng, đúng quy định, để đội ngũ nhân viên và cộng tác viên biên – phiên dịch làm việc ổn định và gắn bó lâu dài.
-            </p>
+             Có kinh nghiệm 14  năm làm công tác hành chính  nhân sự trong ngành y tế công lập. Có bằng Cử nhân Quản trị Kinh doanh. Tôi muốn đưa kinh nghiệm quản lý hồ sơ, quy chế và đánh giá nhân sự vào môi trường doanh nghiệp tại YLC: xây dựng công tác nhân sự rõ ràng, đúng quy định, để đội ngũ nhân viên và cộng tác viên biên – phiên dịch làm việc ổn định và gắn bó lâu dài.</p>
           </section>
 
           <section aria-labelledby="s2">
@@ -429,8 +419,8 @@
             <div class="timeline">
 
             <div class="job">
-              <h3>Viên chức hành chính – nhân sự <span class="org">– Trạm Y tế xã Hiệp Phước</span></h3>
-              <div class="when" data-k="job-hp-when"><span class="ph">[MM/YYYY]</span> – <span class="ph">[nay / MM/YYYY]</span></div>
+              <h3>Chuyên Viên hành chính – nhân sự <span class="org">– Trạm Y tế xã Hiệp Phước</span></h3>
+              <div class="when" data-k="job-hp-when">01/01/2026 – 31/12/2026</div>
               <ul class="tasks">
                 <li>Phụ trách công tác hành chính – nhân sự của trạm: hồ sơ viên chức, công văn đi – đến, báo cáo định kỳ.</li>
                 <li>Tham gia xây dựng đề án vị trí việc làm; tổng hợp báo cáo kiểm điểm, đánh giá, xếp loại cuối năm.</li>
@@ -439,8 +429,8 @@
             </div>
 
             <div class="job">
-              <h3>Phó Trưởng phòng Tổ chức – Hành chính <span class="org">– Trung tâm Y tế Nhà Bè</span></h3>
-              <div class="when" data-k="job-ttyt-when">12/2022 – <span class="ph">[MM/YYYY]</span></div>
+              <h3>Chuyên Viên hành chính – nhân sự<span class="org">– Trung tâm Y tế Nhà Bè</span></h3>
+              <div class="when" data-k="job-ttyt-when">12/2022 – 31/12/2025</div>
               <ul class="tasks">
                 <li>Cùng trưởng phòng điều hành công tác tổ chức – nhân sự – hành chính của toàn trung tâm.</li>
                 <li>Quản lý hồ sơ, lý lịch viên chức và người lao động; theo dõi trọn quá trình nhân sự: tuyển dụng, bổ nhiệm, nâng lương, khen thưởng, kỷ luật, nghỉ việc.</li>
@@ -451,10 +441,10 @@
             </div>
 
             <div class="job">
-              <h3>Chuyên viên hành chính, sau đó Phó Trưởng phòng Tổ chức – Hành chính <span class="org">– Trung tâm Y tế Dự phòng Nhà Bè</span></h3>
+              <h3>Nhân Viên hành chính<span class="org">– Trung tâm Y tế Dự phòng Nhà Bè</span></h3>
               <div class="when">11/2013 – 11/2022</div>
               <ul class="tasks">
-                <li>Bắt đầu ở vị trí chuyên viên hành chính: văn thư, hồ sơ và báo cáo định kỳ; sau đó được bổ nhiệm Phó Trưởng phòng Tổ chức – Hành chính.</li>
+                <li>Bắt đầu ở vị trí chuyên viên hành chính: văn thư, hồ sơ và báo cáo định kỳ.</li>
                 <li>Vừa làm vừa học, hoàn thành chương trình Cử nhân Quản trị Kinh doanh và Trung cấp Lý luận chính trị – Hành chính.</li>
               </ul>
             </div>
@@ -486,7 +476,7 @@
             </div>
             <div class="skill-group">
               <h3>Tin học</h3>
-              <p data-k="it">Word, Excel, PowerPoint<span class="ph">[, phần mềm nhân sự/chấm công nếu có]</span></p>
+              <p data-k="it">Word, Excel, PowerPoint, phần mềm nội bộ của sở nội vụ và sở y tế</p>
             </div>
             <div class="skill-group">
               <h3>Ngoại ngữ</h3>
@@ -522,17 +512,17 @@
           <section aria-labelledby="s8">
             <h2 id="s8"><span class="num">VIII.</span>Thông tin thêm</h2>
             <dl class="fields">
-              <div class="field"><dt>Có thể đi làm</dt><dd data-k="start"><span class="ph">[thời gian]</span></dd></div>
-              <div class="field"><dt>Mức lương mong muốn</dt><dd data-k="salary"><span class="ph">[thỏa thuận]</span></dd></div>
+              <div class="field"><dt>Có thể đi làm</dt><dd data-k="start">01/02/2027</dd></div>
+              <div class="field"><dt>Mức lương mong muốn</dt><dd data-k="salary">[thỏa thuận]</dd></div>
             </dl>
           </section>
         </aside>
       </div>
 
       <footer class="sign">
-        <span>Tôi xin cam đoan những thông tin trên là đúng sự thật.</span>
+        <span></span>
         <div class="who">
-          <span data-k="sign-date">TP. Hồ Chí Minh, ngày <span class="ph">…</span> tháng <span class="ph">…</span> năm 2026</span>
+          <span data-k="sign-date">TP. Hồ Chí Minh, ngày 17 tháng 12 năm 2026</span>
           <b>Nguyễn Ngọc Quỳnh Anh</b>
         </div>
       </footer>
@@ -540,91 +530,8 @@
   </div>
 </main>
 
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-
 <script>
-(() => {
-  const PREFIX = 'cv-qa:';
-  const store = {
-    get: k => { try { return localStorage.getItem(PREFIX + k); } catch { return null; } },
-    set: (k, v) => { try { localStorage.setItem(PREFIX + k, v); return true; } catch { return false; } },
-    clear: () => { try { Object.keys(localStorage).filter(k => k.startsWith(PREFIX)).forEach(k => localStorage.removeItem(k)); } catch {} }
-  };
-  const $ = id => document.getElementById(id);
-  const toast = msg => { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 2200); };
-
-  /* ---------- Photo ---------- */
-  const photo = $('photo'), img = $('photoImg'), input = $('photoInput');
-  const showImg = src => { img.src = src; photo.classList.add('has-img'); };
-  const saved = store.get('photo');
-  if (saved) showImg(saved);
-  else {
-    // Fallback: a file named photo.jpg placed next to index.html
-    const probe = new Image();
-    probe.onload = () => showImg(probe.src);
-    probe.src = 'photo.jpg';
-  }
-
-  function loadFile(file) {
-    if (!file || !file.type.startsWith('image/')) { toast('Hãy chọn một tệp ảnh (JPG, PNG…).'); return; }
-    const reader = new FileReader();
-    reader.onload = () => {
-      const src = new Image();
-      src.onload = () => {
-        // Crop to 3:4 from the centre and scale down so it stays light
-        const W = 600, H = 800, r = 3 / 4;
-        let sw = src.width, sh = src.height, sx = 0, sy = 0;
-        if (sw / sh > r) { sw = sh * r; sx = (src.width - sw) / 2; }
-        else { sh = sw / r; sy = Math.max(0, (src.height - sh) / 3); }
-        const c = document.createElement('canvas'); c.width = W; c.height = H;
-        c.getContext('2d').drawImage(src, sx, sy, sw, sh, 0, 0, W, H);
-        const data = c.toDataURL('image/jpeg', 0.9);
-        showImg(data);
-        toast(store.set('photo', data) ? 'Đã đổi ảnh.' : 'Đã đổi ảnh, nhưng trình duyệt không lưu được để mở lại lần sau.');
-      };
-      src.src = reader.result;
-    };
-    reader.readAsDataURL(file);
-  }
-  const pick = () => input.click();
-  photo.addEventListener('click', pick);
-  $('btnPhoto').addEventListener('click', pick);
-  input.addEventListener('change', () => { loadFile(input.files[0]); input.value = ''; });
-  ['dragenter', 'dragover'].forEach(e => photo.addEventListener(e, ev => { ev.preventDefault(); photo.classList.add('drag'); }));
-  ['dragleave', 'drop'].forEach(e => photo.addEventListener(e, ev => { ev.preventDefault(); photo.classList.remove('drag'); }));
-  photo.addEventListener('drop', ev => loadFile(ev.dataTransfer.files[0]));
-
-  /* ---------- Editable fields ---------- */
-  const editables = [...document.querySelectorAll('[data-k]')];
-  const markPlaceholders = el => el.querySelectorAll('.ph').forEach(p => {
-    if (!/^\s*[\[…]/.test(p.textContent)) p.classList.remove('ph');
-  });
-  editables.forEach(el => {
-    const v = store.get('f2:' + el.dataset.k);
-    if (v !== null) el.innerHTML = v;
-    el.addEventListener('input', () => { markPlaceholders(el); store.set('f2:' + el.dataset.k, el.innerHTML); });
-    el.addEventListener('paste', ev => { // paste as plain text so formatting stays consistent
-      ev.preventDefault();
-      document.execCommand('insertText', false, (ev.clipboardData || window.clipboardData).getData('text'));
-    });
-  });
-
-  const btnEdit = $('btnEdit');
-  btnEdit.addEventListener('click', () => {
-    const on = btnEdit.getAttribute('aria-pressed') !== 'true';
-    btnEdit.setAttribute('aria-pressed', on);
-    btnEdit.textContent = on ? 'Xong' : 'Sửa nội dung';
-    document.body.classList.toggle('editing', on);
-    editables.forEach(el => el.contentEditable = on);
-    if (on) { editables[0].focus(); toast('Bấm vào khung nét đứt để sửa. Nội dung tự lưu.'); }
-    else toast('Đã lưu nội dung.');
-  });
-
-  $('btnPrint').addEventListener('click', () => window.print());
-  $('btnReset').addEventListener('click', () => {
-    if (confirm('Xóa ảnh và mọi nội dung đã sửa, quay về bản gốc?')) { store.clear(); location.reload(); }
-  });
-})();
+  document.getElementById('btnPrint').addEventListener('click', () => window.print());
 </script>
 </body>
 </html>
